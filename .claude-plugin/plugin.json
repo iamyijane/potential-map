@@ -1,0 +1,18 @@
+{
+  "name": "potential-map",
+  "displayName": "潜能地图",
+  "version": "0.2.0",
+  "description": "用四轮以内的中文对话，从真实经历中梳理优势信号、能量模式、价值边界与可验证方向。",
+  "author": {
+    "name": "Yan"
+  },
+  "homepage": "https://github.com/iamyijane/potential-map",
+  "repository": "https://github.com/iamyijane/potential-map",
+  "license": "MIT",
+  "keywords": [
+    "自我探索",
+    "优势",
+    "潜能",
+    "中文"
+  ]
+}

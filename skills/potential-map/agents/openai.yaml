@@ -1,0 +1,6 @@
+interface:
+  display_name: "潜能地图"
+  short_description: "四轮从真实经历中梳理优势、能量、价值边界与可验证方向"
+  default_prompt: "请使用 $potential-map 帮我从真实经历中梳理一张可修正、可验证的潜能地图，最多四次回复后先交图。"
+policy:
+  allow_implicit_invocation: true

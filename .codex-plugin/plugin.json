@@ -1,0 +1,32 @@
+{
+  "name": "potential-map",
+  "version": "0.2.0",
+  "description": "跨平台潜能探索 Skill 的 OpenAI 适配：用四轮以内的中文对话，从真实经历中梳理优势信号、能量模式、价值边界与可验证方向。",
+  "author": {
+    "name": "Yan"
+  },
+  "license": "MIT",
+  "keywords": [
+    "自我探索",
+    "优势",
+    "潜能",
+    "职业探索",
+    "中文"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "潜能地图",
+    "shortDescription": "四轮从真实经历中看见优势、能量与价值边界",
+    "longDescription": "从普通经历、选择、挫败、求助与反复出现的行为中，整理一张有证据状态、可修正、可继续验证的个人潜能地图。",
+    "developerName": "Yan",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "请用四轮以内的对话，帮我从真实经历中梳理一张潜能地图。",
+      "我会讲几段最近发生的事，请帮我找出反复出现的优势信号。",
+      "请只分析我提供的材料，不提问，给我一张暂定的潜能地图。"
+    ]
+  }
+}
