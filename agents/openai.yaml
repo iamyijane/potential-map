@@ -1,0 +1,7 @@
+interface:
+  display_name: "潜力地图"
+  short_description: "从普通经历中提炼有证据、可修正并能用行动验证的潜力地图"
+  default_prompt: "使用 $potential-map 帮我从现有经历中整理一张可修正、可测试的潜力地图。"
+
+policy:
+  allow_implicit_invocation: true
